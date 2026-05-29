@@ -1,2 +1,16 @@
 __pycache__/
-.DS_Storels
+.DS_Store
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# AWS / credentials
+.env
+*.pem
