@@ -1,0 +1,5 @@
+// {
+//     "tflint.excludeRules": [
+//         "terraform_required_providers"
+//     ]
+// }
